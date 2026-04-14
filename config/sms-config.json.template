@@ -1,0 +1,19 @@
+{
+  "provider": "africastalking",
+  "credentials": {
+    "apiKey": "YOUR_API_KEY_HERE",
+    "username": "YOUR_USERNAME_HERE",
+    "shortCode": "YOUR_SHORT_CODE",
+    "senderId": "OpenClaw"
+  },
+  "telegram": {
+    "botLink": "https://t.me/yourbot",
+    "welcomeMessage": "Welcome! Click the link above to join Telegram for file sharing and rich features."
+  },
+  "autoReplies": {
+    "HI": "Hello! For file sharing and rich features, join our Telegram: {telegramLink}",
+    "JOIN": "Welcome! Join our Telegram here: {telegramLink}",
+    "HELP": "Need help? Join Telegram for support: {telegramLink}",
+    "INFO": "Get more information on Telegram: {telegramLink}"
+  }
+}
